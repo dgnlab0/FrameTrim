@@ -32,11 +32,9 @@
 | :--- | :---: | :---: | :---: |
 | **Average FPS** | 26 FPS | **33 FPS** | **+7 FPS (+26.9%)** |
 | **Maximum FPS** | 30 FPS | **37 FPS** | **+7 FPS (+23.3%)** |
-| **Minimum FPS** | 22 FPS | **28 FPS**\* | **+6 FPS (+27.3%)** |
-| **Low 5th** | 23 FPS | **30 FPS**\* | **+7 FPS (+30.4%)** |
-| **VRAM Used** | 5.3 GB | **5.2 GB** | **-0.1 GB** |
-
-<sup>*In our latest internal build (with improved frame pacing, thread scheduling, and persistent pipeline caching), minimum & Low 5th reached **29 FPS / 31 FPS** at 5.3 GB VRAM — see [`DEVLOG.md`](DEVLOG.md).</sup>
+| **Minimum FPS** | 22 FPS | **29 FPS** | **+7 FPS (+31.8%)** |
+| **Low 5th** | 23 FPS | **31 FPS** | **+8 FPS (+34.8%)** |
+| **VRAM Used** | 5.3 GB | **5.3 GB** | **0 MB extra** |
 
 <table>
   <tr>
@@ -45,7 +43,7 @@
   </tr>
   <tr>
     <td><img src="assets/wukong-fg-off-stock.png" alt="Black Myth Wukong Stock FG Off"></td>
-    <td><img src="assets/wukong-fg-off-frametrim.png" alt="Black Myth Wukong FrameTrim FG Off"></td>
+    <td><img src="assets/wukong-fg-off-frametrim.jpg" alt="Black Myth Wukong FrameTrim FG Off"></td>
   </tr>
 </table>
 
@@ -53,9 +51,9 @@
 
 | Metric | Stock | FrameTrim | Gain |
 | :--- | :---: | :---: | :---: |
-| **Average FPS** | 47 FPS | **56 FPS** | **+9 FPS (+19.1%)** |
-| **Maximum FPS** | 54 FPS | **66 FPS** | **+12 FPS (+22.2%)** |
-| **Minimum FPS** | 41 FPS | **50 FPS** | **+9 FPS (+22.0%)** |
+| **Average FPS** | 47 FPS | **57 FPS** | **+10 FPS (+21.3%)** |
+| **Maximum FPS** | 54 FPS | **67 FPS** | **+13 FPS (+24.1%)** |
+| **Minimum FPS** | 41 FPS | **52 FPS** | **+11 FPS (+26.8%)** |
 | **Low 5th** | 42 FPS | **53 FPS** | **+11 FPS (+26.2%)** |
 | **VRAM Used** | 5.8 GB | **5.8 GB** | **0 MB extra** |
 
@@ -66,7 +64,7 @@
   </tr>
   <tr>
     <td><img src="assets/wukong-fg-on-stock.png" alt="Black Myth Wukong Stock FG On"></td>
-    <td><img src="assets/wukong-fg-on-frametrim.png" alt="Black Myth Wukong FrameTrim FG On"></td>
+    <td><img src="assets/wukong-fg-on-frametrim.jpg" alt="Black Myth Wukong FrameTrim FG On"></td>
   </tr>
 </table>
 

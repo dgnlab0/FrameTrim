@@ -35,7 +35,7 @@ Current status: **In Active Development** (targeting Steam release).
 
 | Game | Engine / API | Status | Notes |
 | :--- | :--- | :---: | :--- |
-| *Black Myth: Wukong Benchmark Tool* | UE5 / DX12 (Full RT) | ✅ Verified | **+26.9% Avg / +34.8% Low 5th** (FG Off), **+19.1% Avg / +26.2% Low 5th** (FG On) |
+| *Black Myth: Wukong Benchmark Tool* | UE5 / DX12 (Full RT) | ✅ Verified | **+26.9% Avg / +34.8% Low 5th** (FG Off), **+21.3% Avg / +26.8% Min / +26.2% Low 5th** (FG On) |
 | *VALORANT* | UE / Anti-Cheat | 🔒 Locked | Automatically detected and blocked by anti-cheat safeguards |
 
 Want a specific single-player DX12 game tested? [Submit a Game Request](../../issues/new?template=game_request.md).

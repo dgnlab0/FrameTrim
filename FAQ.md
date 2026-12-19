@@ -14,7 +14,7 @@ FrameTrim provides four distinct modes so you stay in control:
 - **Stock Mode:** Disables optimizations cleanly so you can A/B benchmark against vanilla performance without deleting your calibration.
 
 ### How is this different from Frame Generation / Lossless Scaling?
-Frame Generation inserts interpolated frames *after* rendering. FrameTrim reduces actual GPU/CPU rendering cost and smooths frame pacing *before* frames reach the screen — so it **stacks cleanly with DLSS Frame Generation** (as shown in the FG On benchmark: **47 → 56 FPS**, **Low 5th 42 → 53 FPS**).
+Frame Generation inserts interpolated frames *after* rendering. FrameTrim reduces actual GPU/CPU rendering cost and smooths frame pacing *before* frames reach the screen — so it **stacks cleanly with DLSS Frame Generation** (as shown in the FG On benchmark: **47 → 57 FPS**, **Min 41 → 52 FPS**, **Low 5th 42 → 53 FPS**).
 
 ### Do I need to recalibrate after FrameTrim updates?
 No. Future launcher updates automatically upgrade existing game profiles without forcing recalibration.

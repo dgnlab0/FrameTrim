@@ -13,10 +13,11 @@ Progress notes for **FrameTrim** by **DGNLab**. Updates are posted as major mile
 - **Seamless Core Updates:** Future launcher updates upgrade already-calibrated games automatically without forcing recalibration.
 - **Improved UI Safety:** Added a confirmation prompt before removing calibration, pointing users to **Stock Mode** for quick A/B comparisons.
 
-**Verified on *Black Myth: Wukong Benchmark Tool*** (`1440p · High · DLSS 75 · Full RT: Very High · FG Off`)
+**Verified on *Black Myth: Wukong Benchmark Tool*** (`1440p · High · DLSS 75 · Full RT: Very High`)
 - Seamless auto-update upgraded the existing calibration with zero recalibration required.
 - All runtime, latency, and caching features verified cleanly with `0` errors.
-- Result: **Avg 33 FPS / Max 37 FPS / Min 29 FPS / Low 5th 31 FPS / VRAM 5.3 GB** *(up from Stock Avg 26 / Min 22 / Low 5th 23)*.
+- **FG Off:** **Avg 33 FPS / Max 37 FPS / Min 29 FPS / Low 5th 31 FPS / VRAM 5.3 GB** *(up from Stock Avg 26 / Min 22 / Low 5th 23)*.
+- **FG On (warm cache):** **Avg 57 FPS (+21.3%) / Max 67 FPS (+24.1%) / Min 52 FPS (+26.8%) / Low 5th 53 FPS (+26.2%) / VRAM 5.8 GB** *(up from Stock Avg 47 / Max 54 / Min 41 / Low 5th 42)*.
 
 ---
 
