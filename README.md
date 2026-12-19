@@ -2,7 +2,7 @@
 
 # FrameTrim
 
-**Automatic DirectX 12 & Unreal Engine 5 shader and frame-time optimizer for single-player PC games.**
+**Automatic DirectX 12 & Unreal Engine 4/5 shader and frame-time optimizer for single-player PC games.**
 
 [![Status](https://img.shields.io/badge/status-in%20development-orange)](ROADMAP.md)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11%20%7C%20DirectX%2012-0078D4)](#how-it-works)

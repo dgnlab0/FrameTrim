@@ -19,7 +19,7 @@ Current status: **In Active Development** (targeting Steam release).
 - [x] Automatic core updates without requiring recalibration
 
 ### In Progress
-- [ ] Expanding real-world benchmarks across more UE5 & DX12 titles
+- [ ] Expanding real-world benchmarks across more UE4/UE5 & DX12 titles
 - [ ] Collecting end-to-end input latency comparisons
 - [ ] Further ray tracing VRAM and frame-time efficiency improvements
 

@@ -4,7 +4,7 @@
 No. FrameTrim is planned as a commercial **Steam** release by **DGNLab**. This repository serves as a public showcase, benchmark archive, roadmap, and development log so players can follow progress and request games to test.
 
 ### Will it get me banned in online games?
-FrameTrim is strictly for **offline, single-player DX12 games**. It includes built-in anti-cheat detection and automatically locks protected titles (such as *VALORANT*) before touching any file in the game directory.
+FrameTrim is strictly for **offline, single-player DX12 games** (including Unreal Engine 4/5 and other DirectX 12 engines). It includes built-in anti-cheat detection and automatically locks protected titles (such as *VALORANT*) before touching any file in the game directory.
 
 ### Does it lower my graphics quality?
 FrameTrim provides four distinct modes so you stay in control:
