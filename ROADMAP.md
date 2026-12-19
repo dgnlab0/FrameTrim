@@ -1,0 +1,41 @@
+# FrameTrim Roadmap
+
+Current status: **In Active Development** (targeting Steam release).
+
+---
+
+## Milestones
+
+### Completed
+- [x] Desktop launcher with automatic Steam & manual DX12 game detection
+- [x] Anti-cheat auto-detection & write-lock safeguards
+- [x] Per-game automatic calibration (`Safe / Lossless`, `Balanced`, `High FPS`)
+- [x] 1-click **Stock Mode** (A/B testing without losing calibration)
+- [x] Streamlined runtime layer with minimal gameplay overhead
+- [x] Lossless ray tracing & shader efficiency optimizations
+- [x] Windows 11 background-throttling protection
+- [x] Improved frame pacing & lower input latency
+- [x] Persistent pipeline caching across launches
+- [x] Automatic core updates without requiring recalibration
+
+### In Progress
+- [ ] Expanding real-world benchmarks across more UE5 & DX12 titles
+- [ ] Collecting end-to-end input latency comparisons
+- [ ] Further ray tracing VRAM and frame-time efficiency improvements
+
+### Planned for Steam Release
+- [ ] Guided onboarding & hardware/driver diagnostics
+- [ ] Store packaging & compliance checks
+- [ ] Closed beta testing with community-requested DX12 games
+- [ ] Steam store page & wishlist launch
+
+---
+
+## Tested Games
+
+| Game | Engine / API | Status | Notes |
+| :--- | :--- | :---: | :--- |
+| *Black Myth: Wukong Benchmark Tool* | UE5 / DX12 (Full RT) | ✅ Verified | **+26.9% Avg / +34.8% Low 5th** (FG Off), **+19.1% Avg / +26.2% Low 5th** (FG On) |
+| *VALORANT* | UE / Anti-Cheat | 🔒 Locked | Automatically detected and blocked by anti-cheat safeguards |
+
+Want a specific single-player DX12 game tested? [Submit a Game Request](../../issues/new?template=game_request.md).
