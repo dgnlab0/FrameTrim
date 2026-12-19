@@ -4,6 +4,21 @@ Progress notes for **FrameTrim** by **DGNLab**. Updates are posted as major mile
 
 ---
 
+## 2026-12-20 — Second Verified Game (UE4) & Adaptive Shading Improvements
+
+**Added**
+- **Content-Aware Adaptive Shading:** Dynamically adapts shading detail across flat vs. high-detail regions in High FPS Mode while keeping sharp edges and center focus intact.
+- **Texture Filtering Efficiency:** Added balanced texture filtering optimizations in High FPS Mode to reduce memory bandwidth pressure.
+
+**Verified on *Bright Memory: Infinite Benchmark*** (`UE4 · DX12 · 2560×1440 · Ray Tracing`, per-frame CSV)
+- **Average FPS (time-weighted):** **27.3 → 33.4 FPS (+6.1 FPS / +22.3%)**
+- **Low 5th:** **21.8 → 25.8 FPS (+4.0 FPS / +18.2%)**
+- **Low 1st:** **20.3 → 23.4 FPS (+3.2 FPS / +15.6%)**
+- **Total Frames Rendered:** **1,874 → 2,291 (+417 frames / +22.3%)**
+- Verified cleanly with `0` runtime errors.
+
+---
+
 ## 2026-12-19 — Smoother Frame Pacing, Persistent Caching & Auto-Updates
 
 **Added**

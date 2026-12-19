@@ -70,6 +70,19 @@
 
 ---
 
+### Bright Memory: Infinite Benchmark (UE4 · DX12 · 2560×1440 · Ray Tracing)
+
+Measured from the benchmark's built-in per-frame CSV output (same fixed-duration run).
+
+| Metric | Stock | FrameTrim | Gain |
+| :--- | :---: | :---: | :---: |
+| **Average FPS** *(time-weighted)* | 27.3 FPS | **33.4 FPS** | **+6.1 FPS (+22.3%)** |
+| **Low 5th** | 21.8 FPS | **25.8 FPS** | **+4.0 FPS (+18.2%)** |
+| **Low 1st** | 20.3 FPS | **23.4 FPS** | **+3.2 FPS (+15.6%)** |
+| **Total Frames Rendered** | 1,874 | **2,291** | **+417 (+22.3%)** |
+
+---
+
 ## How It Works
 
 FrameTrim combines **per-game automatic calibration** with a **lightweight DirectX 12 optimization layer** designed to reduce wasted GPU and CPU work without lowering your in-game graphics preset:
