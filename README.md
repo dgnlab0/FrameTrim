@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/frametrim-logo.svg" alt="FrameTrim Logo" width="84">
+
 # FrameTrim
 
 **Automatic DirectX 12 & Unreal Engine 4/5 shader and frame-time optimizer for single-player PC games.**
@@ -80,6 +82,32 @@ Measured from the benchmark's built-in per-frame CSV output (same fixed-duration
 | **Low 5th** | 21.8 FPS | **25.8 FPS** | **+4.0 FPS (+18.2%)** |
 | **Low 1st** | 20.3 FPS | **23.4 FPS** | **+3.2 FPS (+15.6%)** |
 | **Total Frames Rendered** | 1,874 | **2,291** | **+417 (+22.3%)** |
+
+---
+
+### Shadow of the Tomb Raider (Custom DX12 Engine · 2560×1440 · Ultra · 16x Anisotropic · RT Shadows: Ultra · DLSS Off)
+
+Measured with the built-in benchmark tool under identical graphics settings (`16x Anisotropic` texture filtering untouched).
+
+| Metric | Stock | FrameTrim | Gain |
+| :--- | :---: | :---: | :---: |
+| **Average FPS** | 59 FPS | **63 FPS** | **+4 FPS (+6.8%)** |
+| **Frames Rendered** | 9,244 | **9,913** | **+669 (+7.2%)** |
+| **GPU Average** | 60 FPS | **65 FPS** | **+5 FPS (+8.3%)** |
+| **GPU 95% (Low)** | 44 FPS | **49 FPS** | **+5 FPS (+11.4%)** |
+| **GPU Min / Max** | 41 / 109 FPS | **44 / 123 FPS** | **+3 / +14 FPS** |
+| **CPU Render 95% / Min** | 65 / 11 FPS | **69 / 60 FPS** | **+4 / +49 FPS** |
+
+<table>
+  <tr>
+    <th>Stock (RT Shadows Ultra)</th>
+    <th>FrameTrim (RT Shadows Ultra)</th>
+  </tr>
+  <tr>
+    <td><img src="assets/sottr-stock.jpg" alt="Shadow of the Tomb Raider Stock"></td>
+    <td><img src="assets/sottr-frametrim.jpg" alt="Shadow of the Tomb Raider FrameTrim"></td>
+  </tr>
+</table>
 
 ---
 

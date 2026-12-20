@@ -4,6 +4,25 @@ Progress notes for **FrameTrim** by **DGNLab**. Updates are posted as major mile
 
 ---
 
+## 2026-12-20 — Third Verified Game (Custom DX12 Engine), In-Game HUD & Crash Safeguards
+
+**Added**
+- **Engine-Agnostic Ray-Traced Shadow Optimization:** Extended automatic DirectX 12 optimization to custom (non-Unreal) engines with ray-traced shadows, preserving foliage transparency and leaving original `16x Anisotropic` texture filtering completely untouched.
+- **Lower-Overhead Adaptive Shading & Smoother Frame Delivery:** Merged adaptive shading updates into a single per-update submission at half-rate on stationary frames, cutting update overhead while keeping frame lows responsive.
+- **Built-In In-Game Performance HUD:** Added a sleek real-time overlay displaying `FPS`, `Frametime`, `1% Low`, `GPU`, `VRAM`, `CPU`, and `RAM` with compact mode and corner placement shortcuts.
+- **Automatic Crash Watchdog:** Automatically switches to **Safe Mode** if a game exits abnormally twice in a row shortly after launch, preserving calibration so users can return to **High FPS** in one click.
+
+**Verified on *Shadow of the Tomb Raider*** (`Custom Engine · DX12 · 2560×1440 · Ultra · 16x Anisotropic · RT Shadows: Ultra · DLSS Off`)
+- **Average FPS:** **59 → 63 FPS (+4 FPS / +6.8%)**
+- **Frames Rendered:** **9,244 → 9,913 (+669 frames / +7.2%)**
+- **GPU Average:** **60 → 65 FPS (+5 FPS / +8.3%)**
+- **GPU 95% (Low):** **44 → 49 FPS (+5 FPS / +11.4%)**
+- **GPU Min / Max:** **41 / 109 → 44 / 123 FPS (+3 / +14 FPS)**
+- **CPU Render 95% / Min:** **65 / 11 → 69 / 60 FPS (+4 / +49 FPS)**
+- Verified cleanly with `0` runtime errors.
+
+---
+
 ## 2026-12-20 — Second Verified Game (UE4) & Adaptive Shading Improvements
 
 **Added**
