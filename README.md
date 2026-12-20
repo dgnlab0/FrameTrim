@@ -109,6 +109,8 @@ Measured with the built-in benchmark tool under identical graphics settings (`16
   </tr>
 </table>
 
+> **Why is the gain smaller than in Wukong or Bright Memory?** In *Shadow of the Tomb Raider*, ray tracing is used **only for shadows** (~15% of total GPU frame time), while the remaining ~85% is traditional rasterization, post-processing, and heavy VRAM bandwidth at 1440p Ultra (~6.8 GB on an 8 GB GPU). Titles with full or multi-effect ray tracing (reflections + global illumination + shadows) have a much larger share of optimizable workload. Because FrameTrim never lowers your in-game preset, resolution, or `16x Anisotropic` filtering, gains naturally scale with how much redundant work each game engine leaves on the table.
+
 ---
 
 ## How It Works

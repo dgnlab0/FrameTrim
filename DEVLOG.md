@@ -20,6 +20,7 @@ Progress notes for **FrameTrim** by **DGNLab**. Updates are posted as major mile
 - **GPU Min / Max:** **41 / 109 → 44 / 123 FPS (+3 / +14 FPS)**
 - **CPU Render 95% / Min:** **65 / 11 → 69 / 60 FPS (+4 / +49 FPS)**
 - Verified cleanly with `0` runtime errors.
+- *Note:* Gains are smaller than in full-RT titles (*Wukong* / *Bright Memory*) because *Shadow of the Tomb Raider* uses ray tracing only for shadows (~15% of frame time), while ~85% is traditional rasterization and heavy 1440p Ultra VRAM bandwidth (~6.8 GB / 8 GB). Without lowering resolution, preset, or `16x Anisotropic` filtering, improvements scale with the share of optimizable workload.
 
 ---
 
